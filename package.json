@@ -1,0 +1,28 @@
+{
+  "name": "cairn",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Verifiable policy and memory layer for autonomous financial agents on Sui.",
+  "scripts": {
+    "dev": "pnpm --dir cairn-landing-page dev",
+    "dev:demo": "pnpm --dir apps/web dev",
+    "build": "pnpm --dir cairn-landing-page build",
+    "build:demo": "pnpm --dir apps/web build",
+    "build:sdk": "pnpm --dir packages/cairn-sdk build",
+    "test": "pnpm --dir apps/web test",
+    "test:run": "pnpm --dir apps/web test:run",
+    "lint": "pnpm --dir cairn-landing-page lint",
+    "move:test": "sui move test --path contracts/cairn",
+    "move:publish": "sui client publish contracts/cairn --gas-budget 100000000",
+    "sdk:publish": "pnpm --dir packages/cairn-sdk publish --access public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  },
+  "packageManager": "pnpm@11.1.1"
+}

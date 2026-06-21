@@ -1,0 +1,6 @@
+packages:
+  - "apps/*"
+  - "cairn-landing-page"
+  - "packages/*"
+allowBuilds:
+  sharp: true

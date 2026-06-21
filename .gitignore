@@ -1,0 +1,10 @@
+node_modules
+dist
+.vite
+.env
+.env.local
+.env.*.local
+coverage
+contracts/**/build
+contracts/**/Move.lock
+*.tsbuildinfo
